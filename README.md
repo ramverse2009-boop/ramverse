@@ -3,8 +3,7 @@ My Gallery
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <head>
-<meta name="google-site-verification" content="fJTPFqjCWFGfGt8P4Jx7wpJVj9ZaiSUDhcrFQH0m-N4" />
+ <meta name="google-site-verification" content="fJTPFqjCWFGfGt8P4Jx7wpJVj9ZaiSUDhcrFQH0m-N4" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>RAMVERSE | My Gallery</title>
